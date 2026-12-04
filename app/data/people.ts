@@ -12,6 +12,7 @@ export const foundingCollective: Person[] = [
   { name: "Larry L. Johnson", title: "Past Chairman, 100 Black Men of Atlanta", coChair: true },
 
   // --- Members ---
+  { name: "Joshua Byrd, JD, MS, BS", title: "Director of Career Services; Professor and Program Chair, School of Criminal Justice, American InterContinental University; Board Member and Chair, Violence Prevention Committee, 100 Black Men of Atlanta" },
   { name: "Kimberly Cinco, MPsy, USN Veteran Ret.", title: "Product Manager + UX Engineer, Health Equity Tracker, Satcher Institute, Morehouse School of Medicine" },
   { name: "Alex E. Crosby, MD, MPH", title: "Medical Epidemiologist, Department of Community Health and Preventive Medicine, Morehouse School of Medicine" },
   { name: "Benjamin Hammond", title: "Senior Software Engineer and Team Lead, Health Equity Tracker, Satcher Institute, Morehouse School of Medicine" },
