@@ -63,7 +63,8 @@ export default function Home() {
             <article id="mission" className="rich-text-block-dark-mode w-richtext">
               <h2>Mission</h2>
               <p>
-                The Violence Prevention Collaborative of Metro Atlanta brings
+                The Violence Prevention Collaborative of Metro Atlanta, a
+                volunteer-led alliance of nonprofit organizations, brings
                 together community organizations, public health leaders,
                 researchers, and civic partners to raise awareness and
                 coordinate action around gun violence as a public health

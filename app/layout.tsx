@@ -7,12 +7,12 @@ const fontVariables = `${sourceSans.variable} ${roboto.variable} ${robotoCondens
 export const metadata: Metadata = {
   title: "Violence Prevention Collaborative of Metro Atlanta",
   description:
-    "Gun violence is a public health emergency. The Violence Prevention Collaborative unites 100 Black Men, The King Center, and MSM to coordinate research, data, and community action across Metro Atlanta.",
+    "Gun violence is a public health emergency. The Violence Prevention Collaborative, a volunteer-led alliance of nonprofit organizations, unites 100 Black Men, The King Center, and MSM to coordinate research, data, and community action across Metro Atlanta.",
   metadataBase: new URL("https://vpcatlanta.org"),
   openGraph: {
     title: "Violence Prevention Collaborative of Metro Atlanta",
     description:
-      "Gun violence is a public health emergency. The Violence Prevention Collaborative unites 100 Black Men, The King Center, and MSM to coordinate research, data, and community action across Metro Atlanta.",
+      "Gun violence is a public health emergency. The Violence Prevention Collaborative, a volunteer-led alliance of nonprofit organizations, unites 100 Black Men, The King Center, and MSM to coordinate research, data, and community action across Metro Atlanta.",
     url: "https://vpcatlanta.org",
     siteName: "Violence Prevention Collaborative of Metro Atlanta",
     type: "website",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Violence Prevention Collaborative of Metro Atlanta",
     description:
-      "Gun violence is a public health emergency. The Violence Prevention Collaborative unites 100 Black Men, The King Center, and MSM to coordinate research, data, and community action across Metro Atlanta.",
+      "Gun violence is a public health emergency. The Violence Prevention Collaborative, a volunteer-led alliance of nonprofit organizations, unites 100 Black Men, The King Center, and MSM to coordinate research, data, and community action across Metro Atlanta.",
     images: ["/images/og-image.png"],
   },
 };
