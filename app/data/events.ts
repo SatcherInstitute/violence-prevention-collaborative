@@ -25,7 +25,9 @@ export const events: VPCEvent[] = [
     id: "2027-symposium",
     title: "2027 Violence Prevention Symposium",
     date: "2027-03-04",
-    summary: "Details and location to be announced.",
+    location:
+      "Morehouse School of Medicine, Calvin Smyre Education Conference Center, 720 Westview Drive SW, Atlanta, GA 30310",
+    summary: "Details to be announced.",
   },
   {
     id: "2026-pre-symposium",
